@@ -1,0 +1,66 @@
+/* === FIX DROPDOWN SIZE === */
+/* === FIX DROPDOWN POSITION UNDER TRIGGER === */
+.navbar-main .dropdown-menu.dropdown-large {
+  width: 600px;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 100%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/* Bố cục và spacing bên trong */
+.dropdown-large .dropdown-item {
+  padding: 6px 12px;
+  font-size: 15px;
+  color: #333;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.dropdown-large .dropdown-item:hover {
+  background-color: #ff6a00;
+  color: #fff;
+}
+
+.dropdown-large nav.row {
+  margin: 0;
+}
+
+.dropdown-large .col-6 {
+  min-width: 250px;
+}
+
+/* Đảm bảo dropdown hiển thị đúng theo menu cha */
+.navbar-main .nav-item.dropdown {
+  position: relative;
+}
+
+/* Padding + spacing inside dropdown */
+.dropdown-large .dropdown-item {
+  padding: 6px 12px;
+  font-size: 15px;
+  color: #333;
+  border-radius: 6px;
+}
+
+.dropdown-large .dropdown-item:hover {
+  background-color: #ff6a00;
+  color: #fff;
+}
+
+/* Prevent overflow and fix small container issue */
+.navbar-main .nav-item.dropdown.position-static {
+  position: static !important;
+}
+
+.dropdown-large nav.row {
+  margin: 0;
+}
+
+.dropdown-large .col-6 {
+  min-width: 250px;
+}

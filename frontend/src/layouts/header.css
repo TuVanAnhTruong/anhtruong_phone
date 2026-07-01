@@ -1,0 +1,61 @@
+.custom-navbar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-inner {
+  height: 80px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #0d6efd;
+}
+
+.desktop-menu {
+  gap: 30px;
+}
+
+.nav-item-custom {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-item-custom:hover {
+  color: #0d6efd;
+}
+
+.nav-item-custom.active {
+  color: #0d6efd;
+}
+
+.nav-item-custom.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 2px;
+  background: #0d6efd;
+}
+
+.search-wrapper {
+  width: 260px;
+}
+
+.mobile-link {
+  text-decoration: none;
+  color: #333;
+  padding: 12px 0;
+  font-weight: 500;
+}
+
+.mobile-link:hover {
+  color: #0d6efd;
+}
